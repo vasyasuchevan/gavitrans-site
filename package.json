@@ -1,0 +1,13 @@
+{
+  "name": "gavitrans-site",
+  "version": "1.0.0",
+  "description": "GAVI TRANS GMBH - Auto service website",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static HTML - no build required'"
+  },
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.0"
+  }
+}
